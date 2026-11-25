@@ -601,11 +601,12 @@ If your code stops working when you switch to Internet Disabled mode and you don
 </div>
 
 We've also set up your Arcus Lab to allow some common remote connections in a secure way, so you can keep your lab in Internet Disabled mode but still maintain access to certain secure services. 
-Here are some things you can **always** access, even with internet disabled: 
+Here are some things you can **always** do, even with internet disabled: 
 
-- Your Arcus data (for example, using commands like `bq_table_download()` from the `bigrquery` package in R, or `bigquery` in Python)
-- Repositories on CHOP's Enterprise GitHub (for example, using `clone`, `push`, and `pull`)
-- Opening external links from within RStudio, such as clicking a link for a vignette from within help documentation in R
+- Access your Arcus data (for example, using commands like `bq_table_download()` from the `bigrquery` package in R, or `bigquery` in Python)
+- Access repositories on CHOP's Enterprise GitHub (for example, using `clone`, `push`, and `pull`)
+- Open external links from within RStudio, such as a link for a vignette from within help documentation in R
+- Install packages and download files using the [Install Tool](#using-the-install-tool)
 
 ### When you Might Need to Enable Internet
 
@@ -613,7 +614,7 @@ There are a few situations where you may find you need internet enabled.
 The most common scenarios are: 
 
 - code that uses an [API](https://liascript.github.io/course/?https://raw.githubusercontent.com/arcus/education_modules/main/demystifying_apis/demystifying_apis.md#1)
-- pushing code to a repository on public GitHub (not CHOP's Enterprise GitHub)
+- pushing code to a repository on public GitHub (not CHOP's Enterprise GitHub--for more information, see [this Forum post](https://forum.arcus.chop.edu/t/cloning-repositories-from-public-github/570))
 
 <div class = "help">
 <b style="color: rgb(var(--color-highlight));">Troubleshooting help</b><br>
@@ -646,14 +647,13 @@ If you need geocoding in your Arcus Lab, we can provide it in a secure way!
 
 </div>
 
+### Installing Packages and Downloading Files
 
-### Installing Packages
-
-When your lab is in Internet Disabled mode, you won't be able to install packages the usual way (using `pip install` for Python or `install.packages()` in R, for example). Instead, Arcus has developed the **Install Tool**. Rather than installing your packages in the same environment that includes your data, when you use this tool, the packages begin are initially installed in a separate environment that doesn't have any data in it. This ensures that, if there is any malicious code in the scripts that govern the installation process, it does not have any access to your data while it executes. Once the packages have finished installing, they become available to you in your lab. At this point, by subsequently running your code in your lab in Internet Disabled mode, even if there is any malicious code in the package you've installed, it doesn't have any access to the Internet in order to exfiltrate your data.
+When your lab is in Internet Disabled mode, you won't be able to install packages or download files the usual way (using `pip install` for Python or `install.packages()` in R, for example, or using `wget` in the Terminal). Instead, Arcus has developed the **Install Tool**. Rather than downloading files and installing your packages in the same environment that includes your data, when you use this tool, everything is initially downloaded and installed in a separate environment that doesn't have any data in it. This ensures that, if there is any malicious code in the scripts that govern the installation process, it does not have any access to your data while it executes. Once the packages have finished installing, they become available to you in your lab. At this point, by subsequently running your code in your lab in Internet Disabled mode, even if there is any malicious code in the package you've installed, it doesn't have any access to the Internet in order to exfiltrate your data.
 
 You can reach the Install Tool from your lab dashboard, under Tools.
 
-![An Arcus Lab dashboard, showing the Arcus Lab Tools section with "Install Tool" at the end of the list.](media/install_dashboard.png)
+![An Arcus Lab dashboard, showing the Arcus Lab Tools section with "Install Form" at the end of the list.](media/install_dashboard.png)
 
 
 <div class = "important">
@@ -665,6 +665,9 @@ Since its not always easy to tell when packages (even legitimate ones) may be ac
 
 #### Using the Install Tool
 
+Installing Packages
+---
+
 When you open the Install Tool, you'll see a dropdown menu for "Select install option." There are options for installing R packages from [CRAN](https://cran.r-project.org/) (either the most recent version or a version that you specify), installing Python packages via either Anaconda (conda) or PyPi (pip), downloading from GitHub, or downloading from other sources (the "Download" option). 
 
 <div class = "important">
@@ -674,7 +677,7 @@ For installing Python packages with Conda or Pip, you will need to specify a Con
 
 </div>
 
-Below is an example of downloading two R packages, but the process is the same for the other available sources.
+Below is an example of downloading and installing two R packages, but the process is the same for the other available sources.
 
 ![The Arcus Install Tool, with "R Packages" selected from the install option drop down menu.](media/install_r_packages.png)
 
@@ -702,125 +705,10 @@ You can now return to your analysis application and your packages will be availa
 
 Note that if you forget and attempt to run `install.packages()` in RStudio while in Internet Disabled mode, you should see a helpful error message reminding you to use the Install Tool instead. If you try to run `conda install` or `pip install` in Python, the kernel may hang (the code will keep trying unsuccessfully to run until it times out).
 
-### Switching Modes
+Downloading files
+---
 
-Once you've opened your lab, on the top left-hand side of the screen is a "Lab Settings" box, which contains Security options for "Internet Disabled" and "Internet Enabled." You can click on the question mark symbol next to the word "Security," which provides condensed information about when to use each mode. When you turn your lab on, it will be booted in whichever mode has been selected. In the example of the screenshot below, turning the lab on would start it in Internet Disabled mode. 
-
-![The lab settings pane contains a security section with two radio buttons: one for Internet Disabled, which is selected here, and one for Internet Enabled. Changing this setting requires the lab to be restarted.](media/lab_settings.png)<!-- style = "max-width: 400px;"-->
-
-If you'd like to switch to a different mode, you can select the option you'd like to switch to. If your lab is already running when you do this, you'll receive a pop-up warning message which informs you that your lab will need to restart in order to apply the new settings. 
-
-![Warning message which reads "You are about to enable the internet for your lab. Changing the setting to Internet Enabled puts your data at a greater security risk. You can reduce risks by keeping the internet disabled in your lab and using the Install Tool when installing packages. If you choose to proceed, this action will restart your lab with the new setting. All your data is stored and will be available upon restart. Would you like to proceed?"](media/internet_enabled_warning.png)<!-- style = "max-width: 400px;"-->
-
-In the following sections, we'll review more specific details about how to work with a variety of tools while using Internet Disabled mode. 
-
-<div class = "help">
-<b style="color: rgb(var(--color-highlight));">Troubleshooting help</b><br>
-
-If you don't see an option to switch from Internet Disabled mode, it's because you don't have permissions to change the mode of your lab.  We offer principal investigators the ability to extend this right only to some of their team.  If that's the case for you, you'll see a message that reads "The PI of this project has specified that internet access should be disabled for this lab. For any related questions, please contact the PI."  
-
-</div>
-
-### Using GitHub with Internet Disabled
-
-Git and GitHub are important tools for researchers, both for your own file management and also for sharing and archiving your research code. 
-
-<div class = "learn-more">
-<b style="color: rgb(var(--color-highlight));">Learning connection</b><br>
-
-Are you interested in getting started with Git and GitHub? 
-Check out these resources: 
-
-- [New to version control](https://liascript.github.io/course/?https://raw.githubusercontent.com/arcus/Arcus_Labs_Orientation/main/new_to_version_control.md) is a document that will help you get started with git, a powerful program for helping you keep track of your research documents over time.
-- [Git Command Line Interface vs. Graphical User Interface](https://liascript.github.io/course/?https://raw.githubusercontent.com/arcus/education_modules/main/git_cli_vs_gui/git_cli_vs_gui.md#1) provides more guidance about tools for using git for version control.
-- [New to GitHub](https://liascript.github.io/course/?https://raw.githubusercontent.com/arcus/Arcus_Labs_Orientation/main/new_to_github.md#1) explains the difference between Git and GitHub and walks through creating and exploring a repository on CHOP's Enterprise GitHub site.
-
-</div>
-
-When you use Git for version control, most actions (such as creating new commits or merging branches) do not require an internet connection, so they work exactly the same whether you have internet disabled or not. 
-
-The exception is any actions that connect to a remote repository, usually hosted on github.com (public GitHub) or github.research.chop.edu (CHOP's Enterprise GitHub), such as **cloning**, **pulling**, or **pushing**. 
-
-#### Public GitHub vs. CHOP's Enterprise GitHub
-
-Because files hosted on CHOP's Enterprise GitHub (github.research.chop.edu) remain on CHOP's servers, we can set up a secure connection to repositories there even when you have your lab in Internet Disabled mode. 
-That means you can clone, push, and pull to and from repositories on CHOP's Enterprise GitHub without having to enable internet in your Arcus Lab. 
-
-For tips on connecting to CHOP's Enterprise GitHub from your Arcus Lab, see [Using Git and GitHub in your Arcus Lab](https://liascript.github.io/course/?https://raw.githubusercontent.com/arcus/Arcus_Labs_Orientation/main/new_to_github.md#using-git-and-github-in-your-arcus-lab).
-
-<div class = "important">
-<b style="color: rgb(var(--color-highlight));">Important note</b><br>
-
-Note: It's still **your responsibility** to make sure you're not inappropriately sharing protected information when you push files to CHOP's Enterprise GitHub. 
-To learn more, read about how to [avoid unintentional data exposure](https://liascript.github.io/course/?https://raw.githubusercontent.com/arcus/Arcus_Labs_Orientation/main/new_to_github.md#avoid-unintentional-data-exposure).
-
-</div>
-
-You can clone a repository on public GitHub without having to enable internet by using the Install Tool in the Tools section on your Lab dashboard.
-But in order to pull from or push to a repository on public GitHub you will have to [enable internet](#switching-modes) (and then you can disable it again afterward).
-
-#### Cloning from Public GitHub with the Install Tool
-
-<div class = "help">
-<b style="color: rgb(var(--color-highlight));">Troubleshooting help</b><br>
-
-Note that the Install Tool currently works only for cloning publicly-visible repositories. 
-
-If the repository you want to clone is private, you'll need to [enable internet](#switching-modes) temporarily to clone the repository and then return to Internet Disabled mode again afterward.
-
-</div>
-
-If you want to clone a publicly-visible repository hosted on github.com while in Internet Disabled mode, use the Install Tool, found in the Tools section on your Lab dashboard.
-
-![An Arcus Lab dashboard, showing the Arcus Lab Tools section with "Install Tool" at the end of the list.](media/install_dashboard.png)
-
-When you open the Install Tool, select "Git" from the install option drop down menu.
-
-![The Arcus Install Tool, with "Git" selected from the install option drop down menu.](media/install_git.png)
-
-Copy the URL for the repository you wish to clone. 
-Also fill in what you want to use as the local repository name; usually, this will be the same as the repository name on GitHub, but you can write in something else if you prefer. 
-This will be the name of the directory the files will be saved in in your lab.
-Enter the name of the branch you wish to clone; if you leave it blank, it will clone the default branch for that repository (usually `main`, or `master` for older repositories).
-
-![`The Arcus Install Tool, with "https://github.com/arcus/Arcus_Labs_Orientation" entered for "Enter the URL to the repository you would like to clone." "Arcus_Labs_Orientation" is entered for "Enter local repository name." "Enter branch name" is left blank.`](media/install_git_repository.png)
-
-Click "Submit" to start cloning the repository.
-
-![The "Submit" button is at the bottom right of the Arcus Install Tool.](media/install_git_submit.png)
-
-You'll see the directory it's cloning to in the messages on the screen -- this will be `~/git/repository_name` where `~` is your home directory (your CHOP username), and `repository_name` is whatever you entered in the Install Tool.
-In this example, it's `/home/hartmanr1/git/Arcus_Labs_Orientation`.
-
-![After you click "Submit," the install form is replaced by a box showing progress cloning the repository. A printed message at the bottom of the box reads "Submissions still processing..."](media/install_git_processing.png)
-
-When cloning is complete, click OK to close the submission status box. 
-
-![When cloning is complete, the text at the bottom of the box is replaced with "Submissions have finished processing" followed by a button that says "OK."](media/install_git_finished.png)
-
-This repository is now available locally in your lab, saved within the `git` subdirectory of your home directory.
-You can navigate to that directory from within any of the other tools in your Arcus Lab (RStudio, Jupyter, etc.) to access the files.
-
-Note that [files in your home directory are visible only to you](https://forum.arcus.chop.edu/t/which-files-in-my-lab-are-shared-with-the-rest-of-my-team-and-which-are-just-mine/686).
-If you wish to share these files with the other users in your lab, you'll need to move them to a shared directory, such as your `project` folder.
-
-<div class = "help">
-<b style="color: rgb(var(--color-highlight));">Troubleshooting help</b><br>
-
-Remember that you still won't be able to push to or pull from a repository on public GitHub while in Internet Disabled mode. 
-The Install Tool can clone repositories only (not push and pull). 
-
-If you need to push or pull to a repository on public GitHub, you'll need to switch to [Internet Enabled mode](#switching-modes) while you do that and then return to Internet Disabled mode again afterward.
-
-</div>
-
-### Using the Terminal with Internet Disabled
-
-While many Arcus lab users will never need to use the Terminal (or Command Line, as you will sometimes see it called), it can be a very useful tool for processing files, running scripts, and navigating the directory structure of your Arcus lab. In most cases, these processes will not require reaching out to the internet; one notable exception would be connecting to remote repositories on [github.com](https://github.com/), which was discussed in the previous section. Another time you might need to access the internet through the Terminal is if you need to download files from the web, such as reference sequences or annotations for genomics work. 
-
-If you would like to learn more about using the Terminal/Command Line, check out the [New to Bash](https://liascript.github.io/course/?https://raw.githubusercontent.com/arcus/Arcus_Labs_Orientation/main/new_to_bash.md) module for help getting started!
-
-When Internet Enabled mode is "on," such files can be downloaded using a command line tool such as `wget`. However, the more secure way to download files to your Arcus lab is to use the Install Tool. Below is a screenshot of the Install Tool with the **Download** option selected. We've entered the URL of a reference file from the [National Cancer Institute Genomic Data Commons](https://gdc.cancer.gov/about-data/gdc-data-processing/gdc-reference-files) and renamed it to `Antibody_Description_Files_for_TCGA_RPPA_Data_(v36)`. 
+The Install Tool can also be used to download files (such as might otherwise be downloaded using `wget` in the Terminal). Below is a screenshot of the Install Tool with the **Download** option selected. We've entered the URL of a reference file from the [National Cancer Institute Genomic Data Commons](https://gdc.cancer.gov/about-data/gdc-data-processing/gdc-reference-files) and renamed it to `Antibody_Description_Files_for_TCGA_RPPA_Data_(v36)`. 
 
 ![ ](media/install_ref_file_v2.png)
 
@@ -833,7 +721,7 @@ Then you can use the Install Tool to more securely download your files.
 
 </div>
 
-Using the Install Tool does not require that Internet Enabled Mode is on in your lab, and the downloaded file(s) will appear in the `.downloads` folder in your home directory:
+Files downloaded using the Install Tool will appear in the `.downloads` folder in your home directory:
 
 ![Terminal window showing two files in the .downloads folder, including the file downloaded using the Install Tool.](media/downloads_folder_terminal.png)
 
@@ -846,37 +734,24 @@ From there, you can move the file to the directory where you would like to store
 
 </div>
 
-### Using GIS service with the Internet Disabled
+### Switching Modes
 
-**You can access your GIS data within your Arcus lab in exactly the same way whether or not your lab is in Internet Disabled mode.**
-You'll be able to create the GIS Conda environment with relevant Python packages and access the GIS data all while staying in Internet Disabled mode, using the same steps you would with internet enabled.
+Once you've opened your lab, on the top left-hand side of the screen is a "Lab Settings" box, which contains Security options for "Internet Disabled" and "Internet Enabled." You can click on the question mark symbol next to the word "Security," which provides condensed information about when to use each mode. When you turn your lab on, it will be booted in whichever mode has been selected. In the example of the screenshot below, turning the lab on would start it in Internet Disabled mode. 
 
-When you have GIS service attached to your Arcus Lab, the first time you use it you'll need to [create a new python kernel to run GIS](https://forum.arcus.chop.edu/t/gis-data-in-arcus-labs/233). 
-If you have already built the `arcus-gis` kernel, then **you don't need to do it again**. 
+![The lab settings pane contains a security section with two radio buttons: one for Internet Disabled, which is selected here, and one for Internet Enabled. Changing this setting requires the lab to be restarted.](media/lab_settings.png)<!-- style = "max-width: 400px;"-->
 
-However, if your lab is new (or if GIS service is newly added to your lab), you will need to get the Conda environment for GIS.  
-You can do that by running `! arcus get-conda-env arcus-gis` in a code cell in your Jupyter notebook.
+If you'd like to switch to a different mode, you can select the option you'd like to switch to. If your lab is already running when you do this, you'll receive a pop-up warning message which informs you that your lab will need to restart in order to apply the new settings. 
 
-Note that it will take a long time for that code to run, and you only need to do it the first time you use GIS service.
+![Warning message which reads "You are about to enable the internet for your lab. Changing the setting to Internet Enabled puts your data at a greater security risk. You can reduce risks by keeping the internet disabled in your lab and using the Install Tool when installing packages. If you choose to proceed, this action will restart your lab with the new setting. All your data is stored and will be available upon restart. Would you like to proceed?"](media/internet_enabled_warning.png)<!-- style = "max-width: 400px;"-->
 
-<div class = "important">
-<b style="color: rgb(var(--color-highlight));">Tip</b><br>
 
-If you're exploring GIS data in your lab for the first time, we recommend you start by using Jupyter to open the GIS demo notebooks available within your Arcus Lab: 
+<div class = "help">
+<b style="color: rgb(var(--color-highlight));">Troubleshooting help</b><br>
 
-- `arcus/project/src/notebooks/GIS/gis_datasets_demo.ipynb`
-- `arcus/project/src/notebooks/GIS/gis_data_joins_demo.ipynb`
-
-The notebook `gis_datasets_demo.ipynb` will walk you through connecting to your GIS data, including starting with instructions to run `! arcus get-conda-env arcus-gis` the first time you use it.
+If you don't see an option to switch from Internet Disabled mode, it's because you don't have permissions to change the mode of your lab.  We offer principal investigators the ability to extend this right only to some of their team.  If that's the case for you, you'll see a message that reads "The PI of this project has specified that internet access should be disabled for this lab. For any related questions, please contact the PI."  
 
 </div>
 
-If you find you want to install additional Python packages to use while analyzing your GIS data, you can [install them in Internet Disabled mode with the Install Tool](#install-with-conda).
-Be sure to select `arcus-gis` as the Conda environment for the new package(s). 
-
-### Using SQLPad with Internet Disabled
-
-There is no difference in using SQLPad in Internet Disabled mode versus Internet Enabled mode. In fact, you can even access SQLPad without turning your lab on at all! That being said, since we suggest always using Internet Disabled mode unless you have a specific reason to use Internet Enabled, we recommend that if you're using SQLPad while your lab is on, that you do so with Internet Disabled mode on. 
 
 ## Ongoing Communication
 
