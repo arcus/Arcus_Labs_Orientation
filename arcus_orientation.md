@@ -386,43 +386,6 @@ Once you have analyzed your the data in your lab, Arcus's digital archivists wil
 
 Researchers using Arcus are required to contribute their data unless it would be inappropriate to do so.
 
-### Knowledge Check 3
-
-True or False: In most cases, your new Arcus lab will be made available to you immediately after your request.
-
-[( )] True
-[(X)] False
-***
-
-<div class = "answer">
-
-There is a preliminary review and then a more detailed project assessment to determine whether or not Arcus can support your project before your lab will be issued.
-
-Note that if you're on a tight timeline, Arcus may be able to work with you to speed things up. Talk to your Project Owner.
-
-</div>
-
-***
-
-
-
-Which of the following best describes Arcus data contributions?
-
-[( )] Researchers using Arcus will have the option to contribute their data at the end of the project if they wish to do so
-[(X)] Researchers using Arcus are required to contribute their data unless it would be inappropriate to do so
-[( )] Researchers using Arcus are required to contribute their data unless it would be inappropriate to do so, and for the data immediately available to other Arcus users without access restrictions
-***
-
-<div class = "answer">
-
-Researchers using Arcus are expected to contribute data to the Arcus Archive, but there are a number of options in place to restrict access as appropriate, including the option to place a purpose-specific embargo or require approval according to scientific review criteria before access.
-
-During your project assessment, you will meet with an archivist from the Arcus team to discuss potential data contributions from your project, and they will work with you to come up with an appropriate data storage and reuse plan. [See this job aid for more information about data contributions to Arcus](https://assets.arcus.chop.edu/arcus_education_assets/job_aids/arcus_data_sharing_sop.pdf).  
-
-</div>
-
-***
-
 ## Using an Arcus Lab
 
 Each Lab will have its own unique URL that allows project stakeholders (defined by project leaders on both the scientific and Arcus side) to log in.  Not sure what this URL is?  Log in to the main Arcus site at https://arcus.chop.edu and look in the "My Labs" tab under "Applications" to see all the Arcus labs you have access to, with clickable links to allow you to go to those labs directly.
