@@ -218,34 +218,28 @@ Can't I Just Pay Someone?
 
 Additionally, the Department of Biomedical and Health Informatics (DBHI) at CHOP has staff that you can use in a billback model who can handle analysis for you, if you don't have the staff or time to acquire R, Python, and SQL skills.
 
-
-
 ## Getting an Arcus Lab 
 
 Arcus Labs are created as part of an Arcus Scientific Project -- when a researcher at CHOP decides to partner with Arcus to conduct research using Arcus tools and make a data contribution to the CHOP data ecosystem.
 
-You can start the process of beginning a Scientific Project by filling out [a form in our help center](https://support.arcus.chop.edu/servicedesk/customer/portal/6/create/307).
+You can start the process of beginning a Scientific Project by filling out [an intake form in our help center](https://pm.arcus.chop.edu/servicedesk/customer/portal/1/create/400).
 
-When a researcher requests a Scientific Project, Arcus works together with that researcher to determine whether a project is feasible and belongs in Arcus.  Arcus staff also work with the requesting researcher to identify the data and lab needs for the project.  
+When a researcher requests a Scientific Project, Arcus works together with that researcher to determine whether a project is feasible. Arcus staff also work with the requesting researcher to identify the data and lab needs for the project.  
 
 ### Qualifications for Users
 
-To use Arcus (whether Labs or other Arcus tools such as Cohort Discovery), you must fulfill certain requirements, including [CITI training](https://about.citiprogram.org/). The requirements vary based on the regulatory level of the data you are working with.
+To use Arcus (whether Labs or other Arcus tools such as [Cohort Explorer](https://arcus.chop.edu/cohort-explorer)), you must fulfill certain requirements, including [CITI training](https://about.citiprogram.org/).
 
-* If you are working with identified human subject data, you will need to have completed Human Subjects Protection training in [CITI](https://about.citiprogram.org/). Human Subjects Protection training includes any of the following courses:
+* CITI Human Subjects Protection training includes any of the following courses:
   - Biomedical Research
   - Social and Behavioral Research
 
-* If you are working only with Non Human Subjects Research data which is deidentified or honest brokered, and does not require IRB oversight, you may complete a shorter training course:
-  - Arcus Training Course
-  - Administration Supporting Research Course
-
-* If you have completed [CITI trainings](https://about.citiprogram.org/) at an institution other than CHOP (or the University of Pennsylvania, for Penn-based faculty), you must affiliate with CHOP and complete any additional required modules in order to access Arcus.
+* If you have completed CITI trainings at an institution other than CHOP (or the University of Pennsylvania, for Penn-based faculty), you must affiliate with CHOP and complete any additional required modules in order to access Arcus.
   - If you don’t have the appropriate CITI training completed, visit the [Office of Research Compliance page on Human Research Protection page](https://www.research.chop.edu/services/human-research-protection-program-training) for more information.
 
-In addition to [CITI training](https://about.citiprogram.org/), you must also comply with the following requirements:
+In addition to CITI training, you must also comply with the following requirements:
 
-* Be a CHOP Workforce member or Non-Traditional Personnel member with credentials in the Active Directory (these credentials are what you use to log in to CHOP services like email or Epic)
+* Be a CHOP Workforce member or [Non-Traditional Personnel](https://chop365.sharepoint.com/sites/Non-TraditionalPersonnel) member with credentials in the Active Directory (these credentials are what you use to log in to CHOP services like email or Epic)
 * Agree to the [Arcus Terms of Use](https://arcus.chop.edu/terms-of-use)
 * Have an approved Arcus Scientific Project that requires a computational space to work with data.
 
@@ -256,62 +250,23 @@ In addition to [CITI training](https://about.citiprogram.org/), you must also co
 If your planned analysis does not involve human subjects research (for example, you are working with deidentified data or a Limited Data Set), we highly encourage you to put in a request for a Determination of the Need for IRB Review in eIRB **before** beginning your research. 
 If you fail to apply for a Determination of the Need for IRB Review prior to beginning your research activities, you may not be able to publish the results. 
 
-Our privacy team has provided language you can use in your IRB application to explain that you're working with non human subjects research data in Arcus in an [Arcus forum post on when to apply for a Determination of the Need for IRB Review](https://forum.arcus.chop.edu/t/when-to-apply-for-a-determination-of-the-need-for-irb-review/513).
+Our privacy team has provided language you can use in your IRB application to explain that you're working with non human subjects research data in Arcus in the [Arcus Privacy Guide](https://chop365.sharepoint.com/sites/Arcus/SitePages/Privacy-%26-Security.aspx).
 
 </div>
 
 ### Lab Types
 
-Arcus provides Computational Labs, which we've been discussing to this point. These are secure computational environments built for a specific team to conduct research. These are custom-built and there is a detailed approval process for use. 
+Arcus provides Computational Labs, which are secure computational environments built for a specific team to conduct research. These are custom-built and there is a detailed approval process for use. 
 
-Another lab Arcus provides is the Arcus Training Lab. The Arcus Training Lab is set up much like individual computational labs.  However, the Arcus Training Lab is **not** intended for conducting research, but rather, for gaining skills in using Arcus tools.  When you apply for a project with Arcus that includes a scientific lab, you will be invited to use the Arcus Training Lab to gain skills while the Arcus team works on provisioning your lab with the data and tools you need.
+In addition to our individual computational labs, Arcus maintains an Arcus Training Lab. The Arcus Training Lab is set up much like individual computational labs.  However, the Arcus Training Lab is **not** intended for conducting research, but rather, for gaining skills in using Arcus tools.  When you apply for a project with Arcus that includes a scientific lab, you have the option to request access to the Arcus Training Lab to gain skills while the Arcus team works on provisioning your lab with the data and tools you need.
 
-The Arcus Training Lab does provide access to real patient data, but only in **deidentified** form and **not the whole database of patients**. You will be able to create notebooks, tables of data, and other assets in the Arcus Training Lab, but these will be periodically removed and the Training Lab reset to its base image.  This allows you to practice using a Lab and also keeps this shared resource clean for other users.
+The Arcus Training Lab does provide access to real patient data, but only in **deidentified** form and **not the whole database of patients**. You will be able to create notebooks, tables of data, and other assets in the Arcus Training Lab, but these will be periodically removed and the Training Lab reset to its base image.  This allows you to practice using a Lab while keeping this shared resource clean for other users.
 
 ### Access, Network, and Software Requirements
 
-Access to Arcus Computational Lab system is generally limited to the CHOP network, which means you will need to use a CHOP device and be on-campus, use a CHOP device and be off-campus connected by VPN, or use a non-CHOP device via a secure method such as accessing the computational lab through a pass-through service like connect.chop.edu or a VDI (Virtual Desktop Interface).  If your lab needs to be accessed by NTP staff, your lab can be converted to a type that allows for access outside of the CHOP network.  This will require additional time for setup and will require additional downloaded software on the computing devices of all lab users.
+Access to an Arcus Computational Lab is generally limited to the CHOP network, which means you will need to use a CHOP device and be on-campus, use a CHOP device and be off-campus connected by VPN, or use a non-CHOP device via a secure method such as accessing the computational lab through a pass-through service like connect.chop.edu or a VDI (Virtual Desktop Interface).
 
-Users access the Lab via a URL, so it is advisable to have the most current version of a modern Web browser installed (preferably Google Chrome). Internet Explorer or out-of-date versions of modern browsers like Chrome or Firefox may not always render lab services well.
-
-### Knowledge Check 2
-
-Which of the following are required to access **identified** patient data via Arcus? Select all that apply.
-
-[[X]] CITI training
-[[X]] Read and agree to the Arcus Terms of Use
-
-Which of the following are required to access **deidentified** data via Arcus? Select all that apply.
-
-[[X]] CITI training
-[[X]] Read and agree to the Arcus Terms of Use
-***
-
-<div class = "answer">
-
-This answer applies to both questions above. Everyone who will use your lab must have at least one version of CITI training on file in order to access Arcus, regardless of the nature of the research.
-
-For identified data, you'll need CITI training on human subjects research. For deidentified data, you can have CITI training on either human subjects research or non human subjects research (e.g. the “Arcus and/or CDW” course).
-
-</div>
-
-***
-
-True or False: If you'll be working only with deidentified data in Arcus, you don't need to contact the IRB before beginning your research.
-
-[( )] True
-[(X)] False
-***
-
-<div class = "answer">
-
-Although work with purely deidentified data will not count as human subjects research and therefore does not require IRB oversight, you still need to put in a request for a Determination of Not Human Subjects Research from the IRB **before** beginning your research. 
-
-For more details, see this [Arcus forum post from our legal team on when to apply for a Determination of the Need for IRB Review](https://forum.arcus.chop.edu/t/when-to-apply-for-a-determination-of-the-need-for-irb-review/513).
-
-</div>
-
-***
+Users access the Lab via a URL, so it is advisable to have the most current version of a modern Web browser installed.
 
 ## Arcus Scientific Project Process
 
