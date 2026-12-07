@@ -890,81 +890,72 @@ To go more in depth, consider:
 
 For R users, check out this excellent resource: [Happy Git with R](https://happygitwithr.com/). It is a full and detailed set of instructions for how to get started using git if you're already using R and RStudio.
 
-## Troubleshooting: the Reproducible Example
+## Troubleshooting
 
-When you encounter an issue with your code and want to ask for help, you'll find the concept of the **reproducible example** to be very useful.
+There are many advantages to doing your work in an Arcus lab, including increased security, storage, and computing power, but another advantage is that when you ask for help, you can get support from someone who can work in the **exact same environment** you're working in and access the **exact same data**. This removes many of the barriers to being able to replicate issues. Don't hesitate to reach out to Arcus Support if any issues arise in your lab, either by email (arcus-support@chop.edu) or by [submitting a ticket](https://support.arcus.chop.edu/servicedesk/customer/portal/6). 
+
+<div class = "help">
+<b style="color: rgb(var(--color-highlight));">Troubleshooting help</b><br>
+
+When you encounter an issue with your code and want to ask for help, you'll find the concept of the **minimal reproducible example** to be very useful.
 
 A reproducible example is a piece of code that 1) demonstrates your problem and 2) is entirely self-contained, so someone else could copy just that code and run it on their own machine and reproduce your problem. Crucially, just copy-pasting the lines of code from your script that are giving you trouble will usually **not** work as a reproducible example.
 
-To illustrate, let's consider an example of a user having trouble with the `xtabs` function in R. You don't need to understand the code to follow this example, this is just to show different methods of asking a question. Let's take a look at a few different ways they could ask for help.
-
-### Attempt 1
-
-> Hi, I'm trying to get a crosstab table from my data using the `xtabs` function, but it's not working. I'm getting an error that says "‘sum' not meaningful for factors". Can you help?
-
-Although this is a clear and specific request, someone trying to answer this question actually doesn't have a lot to go on --- the problem might be in the data themselves, or there might be a mistake in how the user is writing the code, or maybe the code is actually fine and the problem is just that the user is misunderstanding what this function does so they're using `xtabs` when actually they should be using a different function altogether. Or it could be something else entirely! It's impossible to know.
-
-The way to fix code --- your own or someone else's --- is to test it until it works. Even very experienced programmers don't typically write code without checking that it does what they think it will.
-
-If you want someone to help with your code, you need to give them the chance to run it.
-
-### Attempt 2
-
-> Hi, I'm trying to get a crosstab table from my data using the `xtabs` function, but it's not working.
->
-> Here's the code I'm running and the error I get:
-```
-> xtabs(A ~ B, my_data)
-
-Error in Summary.factor(1:5, na.rm = TRUE) :
-  ‘sum' not meaningful for factors
-```
-
-Although it looks like this is providing a lot more information than the request in Attempt 1, it's actually not. We can see exactly what the user did here, which is somewhat helpful, but since we don't know what the variables A and B are like, we can't tell whether there's a problem in how they're being used in this function.
-
-Having access to your code doesn't mean someone will be able to run it.
-
-### Attempt 3
-
-> Hi, I'm trying to get a crosstab table from my data using the `xtabs` function, but it's not working. I'm getting an error that says "‘sum' not meaningful for factors". Can you help?
->
-> Here's an example of the issue using the `warpbreaks` data:
-```
-> xtabs(wool ~ tension, warpbreaks)
-Error in Summary.factor(c(1L, 1L, 1L, 1L, ... :
-  ‘sum' not meaningful for factors
-```
-
-Here, the user is relying on one of the many [example datasets that come built into R](http://www.sthda.com/english/wiki/r-built-in-data-sets) for just this reason. That means anyone who has R installed will already have the `warpbreaks` data ready and available, whether they realize it or not. If you like, you can open R right now and copy-paste `xtabs(wool ~ tension, warpbreaks)` and you'll see the error the user reports.
-
-This is now a **reproducible example**, and it will be much easier for folks to help figure out what's causing the error.
-
-Note that in addition to using **built-in datasets** like those that come with R, you can also make a reproducible example by **creating example data right in your example code** or by **linking to a publicly available external dataset**.
-
-### Reproducible, minimal, and readable!
-
-Although having your example be reproducible is key, you can write even better examples if you also work to keep them **minimal**, meaning there isn't any extra code beyond what is needed to illustrate your problem, and **readable**, meaning you've taken steps to make your example as easy as possible for someone else to read, like using simple, clear variable names.
+And although having your example be reproducible is key, you can write even better examples if you also work to keep them **minimal**, meaning there isn't any extra code beyond what is needed to illustrate your problem, and **readable**, meaning you've taken steps to make your example as easy as possible for someone else to read, like using simple, clear variable names.
 
 For more details on what makes a good example, see these [instructions on StackOverflow](https://stackoverflow.com/help/minimal-reproducible-example).
 
-**But isn't that a lot of work just to ask a question?**
+</div>
 
-It's true: Good examples take time and thought to write. Since you can't just copy-paste your own code, you usually need to re-write the relevant bit of code from scratch, keeping just the elements important to your problem and making sure anyone helping you will be able to run it on their own machine.
+Below are some common issues and how to solve them.
 
-Writing reproducible examples is time consuming, but you'll find it pays off because you're much more likely to get useful answers to your question, often with working code based on your example which you can then take back and apply in your own script.
+General
+---
 
-Also, remember that you're asking someone else to take time to think about your problem for you --- it's an act of respect to show you've done the work to make it as easy as possible for them to help you.
+[Can't Access Arcus?](https://forum.arcus.chop.edu/t/cant-access-arcus/36)
 
-And sometimes the tinkering that goes into creating a reproducible example will actually solve your problem for you! In trying to create a minimal, reproducible version, you may figure out what the problem was all on your own.  
+[Which files in my lab are shared with the rest of my team, and which are just mine?](https://forum.arcus.chop.edu/t/which-files-in-my-lab-are-shared-with-the-rest-of-my-team-and-which-are-just-mine/686)
 
-### Troubleshooting in Arcus Labs
+Data
+---
 
-There are many advantages to doing your work in an Arcus lab, including increased security, storage, and computing power, but another advantage is that when you ask for help, you can get support from someone who can work in the **exact same environment** you're working in and access the **exact same data**. This removes many of the barriers to being able to replicate issues.
+[I expected more results from my Clinical Data Query](https://forum.arcus.chop.edu/t/i-expected-more-results-from-my-clinical-data-query/110)
 
-That means that something like Attempt 2 above might actually be sufficient, as long as you're asking for help from someone who has access to your computational lab. Whether you're going back and forth between your team members or working on an issue with Arcus staff, you can make your troubleshooting much more efficient by all working in the same environment with the same data. This can save your team a tremendous amount of time over the life of your project.
+[Days of Life vs. Years: Why Can't I have both?](https://forum.arcus.chop.edu/t/days-of-life-vs-years-why-can-t-i-have-both/189)
+
+SQL/SQLPad
+---
+
+[Help! The query I saved in SQLPad is gone!](https://forum.arcus.chop.edu/t/help-the-query-i-saved-in-sqlpad-is-gone/103)
+
+[Help! When I open SQLPad my browser downloads an empty file and shows a blank screen!](https://forum.arcus.chop.edu/t/help-when-i-open-sqlpad-my-browser-downloads-an-empty-file-and-shows-a-blank-screen/681)
+
+Python/Jupyter
+--- 
+
+[Why is Jupyter Slowing Down? And Why is it taking so long to manipulate my DataFrames?](https://forum.arcus.chop.edu/t/why-is-jupyter-slowing-down-and-why-is-it-taking-so-long-to-manipulate-my-dataframes/106)
+
+
+R
+---
+
+[Help! My RStudio is loading very slowly!](https://forum.arcus.chop.edu/t/help-my-rstudio-is-loading-very-slowly/94)
+
+[Unable to view html report in RStudio?](https://forum.arcus.chop.edu/t/unable-to-view-html-report-in-rstudio/946)
+
+[Solution to errors when downloading large tables in R](https://forum.arcus.chop.edu/t/solution-to-errors-when-downloading-large-tables-in-r/869)
+
+[R dependency errors](https://forum.arcus.chop.edu/t/r-dependency-errors/369)
+
+[Advanced: Debugging RStudio Does not Start or Session Crashes](https://forum.arcus.chop.edu/t/advanced-debugging-rstudio-does-not-start-or-session-crashes/243)
+
+[After the Arcus Labs update none of the R libraries I import or install are working](https://forum.arcus.chop.edu/t/after-the-arcus-labs-update-none-of-the-r-libraries-i-import-or-install-are-working/443)
+
+[Error creating plots in RStudio](https://forum.arcus.chop.edu/t/error-creating-plots-in-rstudio/620)
+
 
 ## Appendix: About the documentation
 
 This documentation is written in [Markdown](https://www.markdownguide.org/) and is available on GitHub at [https://github.com/arcus/Arcus_Labs_Orientation](https://github.com/arcus/Arcus_Labs_Orientation). The formatting is made possible through the open-source Markdown renderer [Liascript](https://liascript.github.io). 
 
-Any information that is inaccurate or out-of-date can be reported by submitting a ticket to Arcus Support. 
+Any information that is inaccurate or out-of-date can be reported by [submitting a ticket to Arcus Support](https://support.arcus.chop.edu/servicedesk/customer/portal/6). 
