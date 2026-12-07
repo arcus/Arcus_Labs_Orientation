@@ -50,26 +50,17 @@ Also, you can use the buttons in the upper right to change the size of the text,
 
 ## What is Arcus?
 
-Work With Human Data?
-----
+Arcus is a research information platform that offers cloud-based computational resources and a comprehensive archive of CHOP-based multimodal data, research cohorts, and more. Within a computational lab, researchers utilize tools to manage and analyze data. Investigators can collaborate in Arcus to conduct innovative data-driven research. 
 
-Arcus is a program of the Children's Hospital of Philadelphia Research Institute meant to improve **research rigor and reproducibility** and **data discovery and reuse** within research at CHOP, especially in the area of human and human-derived data and research.  We can provide you with data (data we give you via an Arcus Scientific Lab), archive your research data, help you learn data science skills, help you with research data management, and more!
+Arcus brings together terabytes of high-value clinical and research data, ready for scientific discovery. From omics and geospatial data to rich clinical datasets and more, researchers have access to many data sources. 
 
-Not a Human Subjects Researcher?
------
-
-While some of our tools and services are very expressly related to **human** data (e.g. data from the clinical record, biosamples, and human subject research data), we are also able to help researchers in all domains (basic, non-human models, etc.) at CHOP with other services (e.g. research data lifecycle consultations, data science education).
-
-
-Not at CHOP?
------
-If you're **not** at CHOP, you can still benefit from some of our suggestions and training, even though we can't support you with things like providing datasets.
+Every Arcus project has an associated computational lab environment with your selected data and cohort, along with analysis tools. Each lab is configured to meet the needs of the research team with appropriate storage, compute, and tools. 
 
 The Arcus Scientific Lab 
 ----
 Arcus has tools and products that can be helpful to you at various stages of the research life cycle.  In this document, we're going to talk mostly about **Arcus Scientific Labs**, which are environments that are available via web browser and come pre-populated with reproducible tools and data you specify.  
 
-The Arcus Scientific Lab (we'll shorten here to "lab" or "Arcus lab" many times) exists to allow you to answer a specific scientific question you have posed in the most reproducible, re-usable way possible, with standard file structures and toolsets.  This means that it will be easy for other researchers to re-use your data at a later date.  Working with Arcus labs has benefits now and in the future, when other investigators reuse your analyses or data and provide citations or co-authorship opportunities that will bolster your career.
+The Arcus Scientific Lab (often called an "Arcus lab" or just "lab" for short) exists to allow you to answer a specific scientific question you have posed in the most reproducible, re-usable way possible, with standard file structures and toolsets.  This means that it will be easy for other researchers to re-use your data at a later date.
 
 ## Audience
 
