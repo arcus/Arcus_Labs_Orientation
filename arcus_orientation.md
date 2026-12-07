@@ -748,94 +748,23 @@ If you don't see an option to switch from Internet Disabled mode, it's because y
 
 Once you have an approved lab request, your primary point of contact is your assigned **Project Owner**. This person will be an Arcus staff member, and their role is to act as a concierge ensuring that your project is set up with what you need to help make your scientific project experience a success.
 
-There are also a number of other ways for you to contact Arcus for support, including submitting a ticket in the [Arcus Help Center](https://support.arcus.chop.edu/servicedesk/customer/portals) and posting a question on the [Arcus Forum](https://forum.arcus.chop.edu/).
+There are also several other ways for you to contact Arcus for support, including submitting a ticket in the [**Arcus Help Center**](https://support.arcus.chop.edu/servicedesk/customer/portals) and posting a question on the [Arcus Forum](https://forum.arcus.chop.edu/).
 
-The **Arcus Help Center** ([https://support.arcus.chop.edu/servicedesk/customer/portals](https://support.arcus.chop.edu/servicedesk/customer/portals)) is the system Arcus uses to organize and track requests from lab users and issues that need to be resolved. 
+The Arcus Help Center is the system Arcus uses to organize and track requests from lab users and issues that need to be resolved. 
 There is always a link to Arcus Support in the top right corner of your lab screen. 
 
 ![The buttons in the top right corner of an Arcus Lab include "Search Arcus Forum" and "Support."](media/support.png)
 
-The [Arcus Help Center](https://support.arcus.chop.edu/servicedesk/customer/portals) is especially useful for defined, specific issues, such as the following:
+The Arcus Help Center is especially useful for defined, specific issues, such as the following:
 
 - submitting a bug report if you think something is malfunctioning in your lab
 - requesting a new user be added to your lab
-- requesting additional data be supplied to your lab, including images
+- requesting additional data be supplied to your lab
 - requesting lab enhancements, such as additional memory
 
-You need to be behind CHOP's firewall to access the [Arcus Help Center](https://support.arcus.chop.edu/servicedesk/customer/portals).
+You need to be behind CHOP's firewall to access the Arcus Help Center.
 
-**Arcus Forum** ([https://forum.arcus.chop.edu/](https://forum.arcus.chop.edu/)) is a question-and-answer site (it uses the same format as [StackOverflow](https://stackoverflow.com/), for those familiar with that). Arcus staff also use the [Arcus Forum](https://forum.arcus.chop.edu/) to post announcements about technical updates and fixes to labs, as well as how-to guides for frequently asked questions. You need to be behind the CHOP firewall to access the [Arcus Forum](https://forum.arcus.chop.edu/).
-
-
-### Knowledge Check 5
-
-Which of the following best describes the role of the Project Owner?
-
-[( )] They are the lead researcher on the project
-[(X)] They act as a reference and point of connection between the project researcher(s) and Arcus staff
-[( )] They are available to assist with research project tasks like writing and checking code
-***
-
-<div class = "answer">
-
-The Project Owner acts as a concierge, connecting scientific project users with the right Arcus staff to set up a scientific project in the most helpful way possible.
-
-Project Owners don't assist with research tasks like writing code or analyzing data, although they can help connect researchers to training and resources so they can do those things themselves.  The [Data Science and Biostatistics Unit](https://www.research.chop.edu/data-science-and-biostatistics-unit) is a fee-for-service team within DBHi that can be hired as additional help for scientists who need help working in their Arcus labs.
-
-</div>
-
-***
-
-True or False: The only way you should get in touch with Arcus is via your Project Owner.
-
-[( )] True
-[(X)] False
-***
-
-<div class = "answer">
-
-Although your Project Owner is one option, you are welcome to get in touch with other Arcus staff in whatever way works best for you. Two useful avenues are the [Arcus Help Center](https://support.arcus.chop.edu/servicedesk/customer/portals) and the [Arcus Forum](https://forum.arcus.chop.edu/) site.
-
-</div>
-
-***
-
-If the data in your lab don't look right to you (e.g. you see twice as many patients as you were expecting), which of the following would be good ways to ask for help? Select all that apply.
-
-[[X]] email your Project Owner
-[[X]] submit a ticket at the [Arcus Help Center](https://support.arcus.chop.edu/servicedesk/customer/portals)
-[[X]] post a question on the [Arcus Forum](https://forum.arcus.chop.edu/)
-***
-
-<div class = "answer">
-
-Any of these are fine ways to seek help!
-
-If you have a clear idea of what's going wrong, the most efficient approach might be to submit a ticket in the [Arcus Help Center](https://support.arcus.chop.edu/servicedesk/customer/portals) for the Data team describing the problem.
-
-If you're not sure what's going wrong, then approaching your Project Owner first may save time as they may be able to help you narrow down the issue and direct it to the right person.
-
-If you post on the [Arcus Forum](https://forum.arcus.chop.edu/), the people responding there won't necessarily have access to the details of your lab (as your PO or the Data team would), but they can help if you troubleshoot if you think the error may be in your SQL query, for example.
-
-No matter what, whatever way you pick to ask for help, you can expect to be treated with compassion and respect. Whoever you get in touch with will do their best to connect you with the right solution as quickly as possible.
-</div>
-
-***
-
-Which of the following can you do when you are **outside** of CHOP's firewall? Select all that apply.
-
-[[X]] email your Project Owner
-[[ ]] submit a ticket at the [Arcus Help Center](https://support.arcus.chop.edu/servicedesk/customer/portals)
-[[ ]] post a question on the [Arcus Forum](https://forum.arcus.chop.edu/)
-***
-
-<div class = "answer">
-
-The [Arcus Help Center](https://support.arcus.chop.edu/servicedesk/customer/portals) and [Arcus Forum](https://forum.arcus.chop.edu/) are only available behind the firewall, so you'll need to be on CHOP's network or on the VPN to access them.
-
-</div>
-
-***
+The [**Arcus Forum**](https://forum.arcus.chop.edu/) is a question-and-answer site that Arcus staff use to post announcements about technical updates and fixes to labs, as well as how-to guides for frequently asked questions. You can also ask questions there, or suggest topics that you would like to see. You need to be behind the CHOP firewall to access the Arcus Forum.
 
 ## Organizing Your Project
 
