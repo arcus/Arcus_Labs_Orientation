@@ -169,7 +169,7 @@ CET also allows users to save both prebuilt and user created queries and filteri
 <div class = "learn-more">
 <b style="color: rgb(var(--color-highlight));">Learning connection</b><br>
 
-For more information about the Cohort Explorer Tool, please see the [product release announcement](https://forum.arcus.chop.edu/t/cohort-explorer-tool/1071) [general job aid]((https://forum.arcus.chop.edu/t/arcus-job-aid-cohort-explorer-tool/1075)).
+For more information about the Cohort Explorer Tool, please see the [product release announcement](https://forum.arcus.chop.edu/t/cohort-explorer-tool/1071) and [general job aid]((https://forum.arcus.chop.edu/t/arcus-job-aid-cohort-explorer-tool/1075)).
 
 </div>
 
