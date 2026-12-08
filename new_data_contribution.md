@@ -158,15 +158,18 @@ The [Gene Data Catalog](https://chop.alationcloud.com) is available to everyone 
 
 If a researcher would like to use the archived data in a research project, it will be delivered to an Arcus Scientific Project with an Arcus Computational lab. Arcus vets all requests to work with data according to the nature of the request and the limitations of the data in question. Research results from Arcus Scientific projects will be archived as new research data collections in Arcus.
 
-### Arcus Cohort Discovery
+### Cohort Explorer Tool
 
-Arcus Cohort Discovery (ACD) is a filtering and exploration tool for deidentified clinical CHOP date pulled from Electronic Health Records (EHR). It is ideal for feasibility analysis and research planning allowing for preliminary cohort building for future research projects.  
-The EHR data is simplified to commonly used fields in data requests – things like age, sex, race, ICD codes, and recency of care. This tool allows you to do basic searches to identify cohorts (groups of patients) that share common features, filtering along inclusion and exclusion criteria. EHR data can also be filtered using researcher created reference cohorts research datasets, and biospecimen samples available in CHOP’s Biorepository. ACD enriches the research datasets, as users can see further detail related to the research collection cohort, or see the overlap of participants between research collections.
+Replacing the Arcus Cohort Discovery (ACD) application in 2026, the Cohort Explorer Tool (CET) is a filtering and exploration tool for deidentified clinical CHOP data pulled from Electronic Health Records (EHR) that builds upon the functionality of the previous browser by enabling the delivery of cohorts to an Arcus lab. It is still ideal for feasibility analysis and research planning allowing for preliminary cohort building for future research projects while also letting users request data on demand if desired.  
+
+The EHR data is simplified to commonly used fields in data requests – things like age, sex, race, ICD codes, and recency of care. This tool allows you to do basic searches to identify cohorts (groups of patients) that share common features, filtering along inclusion and exclusion criteria. EHR data can also be filtered using researcher created reference cohorts research datasets, and biospecimen samples available in CHOP’s Biorepository. CET enriches the research datasets, as users can see further detail related to the research collection cohort, or see the overlap of participants between research collections. Cohorts built in the tool are rendered in both SQL and human readable versions.
+
+CET also allows users to save both prebuilt and user created queries and filtering for future exploration and to request delivery of cohorts to an existing or new Arcus Lab. 
 
 <div class = "learn-more">
 <b style="color: rgb(var(--color-highlight));">Learning connection</b><br>
 
-For more information about Arcus Cohort Discovery, please see the [general job aid](https://assets.arcus.chop.edu/arcus_education_assets/job_aids/arcus_cohort_discovery.pdf), and the [job aid for data filtering](https://assets.arcus.chop.edu/arcus_education_assets/job_aids/arcus_cohort_discovery_filters.pdf).
+For more information about the Cohort Explorer Tool, please see the [product release announcement](https://forum.arcus.chop.edu/t/cohort-explorer-tool/1071) and [general job aid](https://forum.arcus.chop.edu/t/arcus-job-aid-cohort-explorer-tool/1075).
 
 </div>
 
