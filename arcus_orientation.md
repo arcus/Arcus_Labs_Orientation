@@ -686,13 +686,11 @@ The [**Arcus Forum**](https://forum.arcus.chop.edu/) is a question-and-answer si
 
 ## Organizing Your Project
 
-Arcus Scientific Projects use a project template implemented by our Library Science team. It's a basic recommended file directory structure for organizing all of the various files related to your study.
-
-It's designed to save researchers time, improve reproducibility, and make it easier to adhere to best practice guidelines like the [NIH's data sharing policy](https://grants.nih.gov/grants/policy/data_sharing/). It will also make things much smoother when it comes time to [contribute data to Arcus](https://assets.arcus.chop.edu/arcus_education_assets/job_aids/arcus_data_contribution_guide.pdf).
+Arcus Scientific Projects use a project template implemented by our Library Science team. This project template is a basic recommended file directory structure for organizing all of the various files related to your study, designed to save researchers time, improve reproducibility, and make it easier to adhere to best practice guidelines like the [NIH's data sharing policy](https://grants.nih.gov/grants/policy/data_sharing/). It will also make things much smoother when it comes time to [contribute data to Arcus](https://assets.arcus.chop.edu/arcus_education_assets/job_aids/arcus_data_contribution_guide.pdf).
 
 Your lab will come with the project template already in place, so all you have to do is set up your workflows to conform to the template.
 
-To get learn more, read [this Forum post about Arcus's Project Template](https://forum.arcus.chop.edu/t/the-arcus-project-template/255) or view the [ guide](https://liascript.github.io/course/?https://raw.githubusercontent.com/arcus/Arcus_Labs_Orientation/data-contribution-2/data_contribution_2_data.md#1) which is linked in the dashboard of your lab:
+To get learn more, read [this Forum post about Arcus's Project Template](https://forum.arcus.chop.edu/t/getting-started-with-the-arcus-project-template/625) or view the [guide](https://liascript.github.io/course/?https://raw.githubusercontent.com/arcus/Arcus_Labs_Orientation/data-contribution-2/data_contribution_2_data.md#1) which is linked in the dashboard of your lab:
 
 ![Getting started documents with Arcus Project Template circled](media/project_template_link.png)
 
@@ -714,8 +712,6 @@ The Arcus Library Science team has put together some great templates and best pr
 - A [basic ETL (extract, transform, load) template](https://storage.googleapis.com/arcus-edu-libsci/Arcus%20RDM%20Resources/arcus_rdm_etl_template.csv), and the [README](https://storage.googleapis.com/arcus-edu-libsci/Arcus%20RDM%20Resources/arcus_rdm_etl_template_README.txt) that goes with it
 - A [data collection/processing template](https://storage.googleapis.com/arcus-edu-libsci/Arcus%20RDM%20Resources/Arcus_RDM_DataCollection_Processing_Template.txt), and its [README](https://storage.googleapis.com/arcus-edu-libsci/Arcus%20RDM%20Resources/Arcus_RDM_DataCollection_Processing_README.pdf)
 
-For more background on this topic, see this [post that answers the question "What is metadata?"](https://education.arcus.chop.edu/what-is-metadata/).
-
 ### Version Control
 
 An important aspect of research data management is the history of your files.  Git is already installed in your lab, and you can also use the Git client native to RStudio.
@@ -725,6 +721,8 @@ To go more in depth, consider:
 * [New to version control](https://liascript.github.io/course/?https://raw.githubusercontent.com/arcus/Arcus_Labs_Orientation/main/new_to_version_control.md#1)
 * [New to GitHub](https://liascript.github.io/course/?https://raw.githubusercontent.com/arcus/Arcus_Labs_Orientation/main/new_to_version_control.md#1)
 * [GitHub's guide to getting started with git](https://docs.github.com/en/get-started/using-git/about-git)
+
+You can access repositories on CHOP's Enterprise GitHub in Internet Disabled Mode in your lab, but you'll need to turn the internet on to [access repositories on public GitHub](https://forum.arcus.chop.edu/t/cloning-repositories-from-public-github/570) unless you use the [Install Tool](#using-the-install-tool).
 
 For R users, check out this excellent resource: [Happy Git with R](https://happygitwithr.com/). It is a full and detailed set of instructions for how to get started using git if you're already using R and RStudio.
 
